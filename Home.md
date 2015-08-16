@@ -33,4 +33,8 @@ Plan:
     + WMT            Wal-Mart Stores Inc.   72.38 Aug 14 Up 0.27 (0.37%)    5,912,505
     + XOM            Exxon Mobil Corporation      78.36 Aug 14   Down 0.29 (0.37%)      9,129,284
 
-2. read the q-a-trading book 
+2. read the q-a-trading book <https://github.com/fs2013/reading/wiki/ernie-chen-book>
+
+3. read more blogs
+
+4. open ib / thinkorswim account? 
