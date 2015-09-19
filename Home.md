@@ -6,16 +6,31 @@
 
 # fundamentals
 +    r_portfolio = beta_portf * r_market  +   alfa_portf
-+    standard deviation of the first part is called market risk
-+    standard deviation of the second term is called residual risk!
++    standard deviation of the first part is called market risk [**market**]
++    standard deviation of the second term is called residual risk! [**skill**]
 +    Information Ratio  =  Mean(alfa_port) / StdDev(alfa_port)
 +    Sharpe Ratio  =  Mean(return) / StdDev(return)
 +    Information Coefficient (IC) is related to the skill of fund manager
 +    Breadth (BR): number of opportunities to execute
++    .
++    .
 +    Fundamental Law:  IR = IC sqrt(BR)
++    .
 +    IR : performance
 +    IC : skill
 +    BR : opportunity
++    .
++    Warren Buffet's: 
+     *    Rewards/Risk = 3.0
+     *    IR = IC * SQRT(trades)
+     *    3. = skill * SQRT(120)
+     *    skill = 0.27
++    Jon Simon's RenTec: 
+     *    Skill = 0.27 / 100 = 0.0027
+     *    IR = 0.0027 * SQRT(trades)
+     *    trades = 1,234,567
++    .
++    r_i(t) = b
 
 
 
