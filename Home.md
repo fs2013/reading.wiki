@@ -4,6 +4,22 @@
 +    time serieis classification/clustering (http://nbviewer.ipython.org/github/alexminnaar/time-series-classification-and-clustering/blob/master/Time%20Series%20Classification%20and%20Clustering.ipynb)
 +    open ib/thinkorswim account?    
 
+# fundamentals
++    r_portfolio = beta_portf * r_market  +   alfa_portf
++    standard deviation of the first part is called market risk
++    standard deviation of the second term is called residual risk!
++    Information Ratio  =  Mean(alfa_port) / StdDev(alfa_port)
++    Sharpe Ratio  =  Mean(return) / StdDev(return)
++    Information Coefficient (IC) is related to the skill of fund manager
++    Breadth (BR): number of opportunities to execute
++    Fundamental Law:  IR = IC sqrt(BR)
++    IR : performance
++    IC : skill
++    BR : opportunity
+
+
+
+
 # current strategy summary - SPY & SH, minute data
 
 +    2015-07-06handle_data:127INFOclosing Equity(38532 [SPXU])
