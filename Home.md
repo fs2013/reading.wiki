@@ -8,6 +8,13 @@
 +    r_portfolio = beta_portf * r_market  +   alfa_portf
 +    standard deviation of the first part is called market risk [**market**]
 +    standard deviation of the second term is called residual risk! [**skill**]
++    .
++    for portfolios:  h_i = %holdings in i
++    r_p = sum_i h_i r_i(t)
++    h1 = .25 h2 = .75,  beta1 = 3 beta2 = 1
++    rp = h1 (beta1 * rm + alfa1) + h2 (beta2 * rm + alfa2) = 1.5 rm + .25 alfa1 + .75 alfa2
+
++    .
 +    Information Ratio  =  Mean(alfa_port) / StdDev(alfa_port)
 +    Sharpe Ratio  =  Mean(return) / StdDev(return)
 +    Information Coefficient (IC) is related to the skill of fund manager
@@ -30,9 +37,6 @@
      *    IR = 0.0027 * SQRT(trades)
      *    trades = 1,234,567
 +    .
-+    r_i(t) = b
-
-
 
 
 # current strategy summary - SPY & SH, minute data
